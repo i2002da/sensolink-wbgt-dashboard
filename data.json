@@ -1,17 +1,17 @@
 {
   "site5": {
     "name": "천안아이파크 5단지",
-    "perceivedTemperature": 9.2,
-    "temperature": 9.2,
-    "humidity": 43.7,
-    "occurredAt": "2026-12-30 14:39:56"
+    "perceivedTemperature": 8.0,
+    "temperature": 8.0,
+    "humidity": 46.4,
+    "occurredAt": "2026-12-30 14:44:57"
   },
   "site6": {
     "name": "천안아이파크 6단지",
     "perceivedTemperature": 7.4,
     "temperature": 7.4,
-    "humidity": 53.9,
-    "occurredAt": "2026-12-30 14:39:39"
+    "humidity": 54.2,
+    "occurredAt": "2026-12-30 14:44:39"
   },
-  "updatedAt": "2026-12-30T05:40:34Z"
+  "updatedAt": "2026-12-30T05:45:34Z"
 }
